@@ -1,0 +1,45 @@
+.container{
+    border: 2px solid;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,250px);
+}
+
+.container>div{
+   
+    padding: 20px;
+
+}
+
+.b{
+    background-color: green;
+    grid-column: 2/4;
+}
+
+.a{
+    background-color: green;
+    grid-row: 1/4;
+}
+
+.f{
+    background-color: green;
+    grid-row: 2/4;
+    grid-column: 4/4;
+}
+
+.c{
+    background-color: red;
+}
+.e{
+    background-color: red;
+}
+.g{
+    background-color: red;
+}
+.d{
+    background-color: orange;
+}
+.h{
+    background-color: orange;
+}
